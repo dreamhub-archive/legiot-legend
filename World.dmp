@@ -1,0 +1,1113 @@
+"aa" = (/turf/Battle_1,/area)
+"ab" = (/obj/Soldier1,/turf/Battle_1,/area)
+"ac" = (/turf/shore3,/area)
+"ad" = (/turf/water,/area)
+"ae" = (/turf/shore8,/area)
+"af" = (/turf/shore1,/area)
+"ag" = (/turf/shore10,/area)
+"ah" = (/turf/shore5,/area)
+"ai" = (/turf/shore11,/area)
+"aj" = (/turf/shore12,/area)
+"ak" = (/turf/shore2,/area)
+"al" = (/turf/shore4,/area)
+"am" = (/turf/House1,/turf/House/EnterHouse1FromWM,/area)
+"an" = (/turf/shore6,/area)
+"ao" = (/turf/fair,/area/EnterFair)
+"ap" = (/turf/Battle_1,/turf/mtn_cave,/area/Cave0)
+"aq" = (/turf/shore9,/area)
+"ar" = (/turf/shore7,/area)
+"as" = (/turf/Airship,/turf/Battle_1,/turf/Airship,/area)
+"at" = (/turf/shore12,/area/MagusSummoningEnter)
+"au" = (/turf/shore2,/area/MagusSummoningEnter)
+"av" = (/turf/shore11,/area/MagusSummoningEnter)
+"aw" = (/turf/shore4,/area/MagusSummoningEnter)
+"ax" = (/turf/Battle_1,/area/MagusSummoningEnter)
+"ay" = (/turf/shore5,/area/MagusSummoningEnter)
+"az" = (/turf/shore6,/area/MagusSummoningEnter)
+"aA" = (/turf/shore3,/area/MagusSummoningEnter)
+"aB" = (/turf/shore8,/area/MagusSummoningEnter)
+"aC" = (/turf/shore10,/area/MagusSummoningEnter)
+"aD" = (/obj/Soldier1{tag = "icon-1L"; icon_state = "1L"},/turf/Battle_1,/area)
+"aE" = (/turf,/area)
+"aF" = (/turf/invisible_wall,/area)
+"aG" = (/turf/Login,/area)
+"aH" = (/turf/Login_icons,/turf/Login,/area)
+"aI" = (/turf/Login_icons,/obj/hud/Verbs/CreateLoad/Crea,/turf/Login,/area)
+"aJ" = (/turf/Login_icons,/obj/hud/Verbs/CreateLoad/te,/turf/Login,/area)
+"aK" = (/turf/Login_icons{tag = "icon-1"; icon_state = "1"},/turf/Login,/area)
+"aL" = (/turf/Login_icons{tag = "icon-2"; icon_state = "2"},/turf/Login,/area)
+"aM" = (/turf/Login_icons{tag = "icon-3"; icon_state = "3"},/turf/Login,/area)
+"aN" = (/turf/Login_icons{tag = "icon-4"; icon_state = "4"},/turf/Login,/area)
+"aO" = (/turf/Login_icons{tag = "icon-5"; icon_state = "5"},/turf/Login,/area)
+"aP" = (/turf/Login_icons{tag = "icon-6"; icon_state = "6"},/turf/Login,/area)
+"aQ" = (/turf/Login_icons{tag = "icon-7"; icon_state = "7"},/turf/Login,/area)
+"aR" = (/turf/Login_icons{tag = "icon-9"; icon_state = "9"},/turf/Login,/area)
+"aS" = (/obj/hud/Verbs/CreateLoad/Loa,/turf,/area)
+"aT" = (/turf/Login_icons,/obj/hud/Verbs/CreateLoad/d,/turf/Login,/area)
+"aU" = (/obj/hud/Verbs/CreateLoad/Exi,/turf/Login,/area)
+"aV" = (/turf/Login_icons,/obj/hud/Verbs/CreateLoad/t,/turf/Login,/area)
+"aW" = (/turf/Login_icons,/turf/Characters{tag = "icon-Crono"; icon_state = "Crono"},/turf/Login,/obj/hud/Characters/Crono,/turf/Characters{tag = "icon-Crono"; name = "Crono"; icon_state = "Crono"},/area)
+"aX" = (/turf/Login_icons,/turf/Characters{tag = "icon-Frog"; icon_state = "Frog"},/turf/Login,/obj/hud/Characters/Frog,/turf/Characters{tag = "icon-Frog"; name = "Frog"; icon_state = "Frog"},/area)
+"aY" = (/turf/Login_icons,/turf/Characters{tag = "icon-Lucca"; icon_state = "Lucca"},/turf/Login,/obj/hud/Characters/Lucca,/turf/Characters{tag = "icon-Lucca"; name = "Lucca"; icon_state = "Lucca"},/area)
+"aZ" = (/turf/Login_icons,/turf/Characters{tag = "icon-Marle"; icon_state = "Marle"},/turf/Login,/obj/hud/Characters/Marle,/turf/Characters{tag = "icon-Marle"; name = "Marle"; icon_state = "Marle"},/area)
+"ba" = (/obj/hud/Characters/Ayla,/turf/Characters{tag = "icon-Ayla"; name = "Ayla"; icon_state = "Ayla"},/area)
+"bb" = (/turf/Login_icons,/turf/Login,/obj/hud/Characters/Robo,/turf/Characters{tag = "icon-Robo"; name = "Robo"; icon_state = "Robo"},/area)
+"bc" = (/turf/Leenesquare/leensquare/l19,/area)
+"bd" = (/turf/Leenesquare/leensquare/l56,/area)
+"be" = (/turf/Leenesquare/leensquare/l52,/area)
+"bf" = (/turf/Leenesquare/leensquare/l59,/area)
+"bg" = (/turf/Leenesquare/leensquare/l55,/area)
+"bh" = (/turf/Leenesquare/leensquare/l57,/area)
+"bi" = (/turf/Leenesquare/leensquare/l53,/area)
+"bj" = (/turf/Leenesquare/leensquare/l58,/area)
+"bk" = (/turf/Leenesquare/leensquare/l54,/area)
+"bl" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l5,/area)
+"bm" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l6,/area)
+"bn" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l12,/area)
+"bo" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l13,/area)
+"bp" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l4,/area)
+"bq" = (/turf/Leenesquare/leensquare/l31,/area)
+"br" = (/turf/Leenesquare/leensquare/l11,/area)
+"bs" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l14,/area)
+"bt" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l4,/turf/Leenesquare/leensquare/l3,/area)
+"bu" = (/turf/Leenesquare/leensquare/l7,/area)
+"bv" = (/turf/Leenesquare/leensquare/l10,/area)
+"bw" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l15,/area)
+"bx" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l2,/area)
+"by" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l8,/area)
+"bz" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l9,/area)
+"bA" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l16,/area)
+"bB" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l1,/area)
+"bC" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l18,/area)
+"bD" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l17,/area)
+"bE" = (/turf/Leenesquare/leensquare/l58,/turf/Leenesquare/leensquare/l85,/area)
+"bF" = (/turf/Leenesquare/leensquare/l54,/turf/Leenesquare/leensquare/l84,/area)
+"bG" = (/turf/Leenesquare/leensquare/l58,/turf/Leenesquare/leensquare/l83,/area)
+"bH" = (/turf/Leenesquare/leensquare/l58,/turf/Leenesquare/leensquare/l86,/area)
+"bI" = (/turf/Leenesquare/leensquare/l73,/area)
+"bJ" = (/turf/Leenesquare/leensquare/l74,/area)
+"bK" = (/turf/Leenesquare/leensquare/l79,/area)
+"bL" = (/turf/Leenesquare/leensquare/l80,/area)
+"bM" = (/turf/Leenesquare/leensquare/l72,/area)
+"bN" = (/turf/Leenesquare/leensquare/l75,/area)
+"bO" = (/turf/Leenesquare/leensquare/l78,/area)
+"bP" = (/turf/Leenesquare/leensquare/l81,/area)
+"bQ" = (/turf/Leenesquare/leensquare/l71,/area)
+"bR" = (/turf/Leenesquare/leensquare/l77,/area)
+"bS" = (/turf/Leenesquare/leensquare/l76,/turf/Leenesquare/leensquare/l51,/turf/invisible_wall,/area)
+"bT" = (/turf/Leenesquare/leensquare/l82,/turf/Leenesquare/leensquare/l51,/turf/Leenesquare/leensquare/l50,/area)
+"bU" = (/turf/Leenesquare/leensquare/l61,/area)
+"bV" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l23,/area)
+"bW" = (/turf/Leenesquare/leensquare/l24,/area)
+"bX" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l25,/area)
+"bY" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l26,/area)
+"bZ" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l27,/area)
+"ca" = (/turf/Leenesquare/leensquare/l19,/turf/Leenesquare/leensquare/l28,/area)
+"cb" = (/turf/Leenesquare/leensquare/l59,/area/LeaveFair)
+"cc" = (/turf/Leenesquare/leensquare/l55,/area/LeaveFair)
+"cd" = (/turf/forest/ground/grass2,/area)
+"ce" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_4,/area)
+"cf" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_13,/area)
+"cg" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_14,/area)
+"ch" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_23,/area)
+"ci" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_24,/area)
+"cj" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_3,/area)
+"ck" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_5,/area)
+"cl" = (/turf/forest/TreeTop1/tree_top_1_12,/area)
+"cm" = (/turf/forest/TreeTop1/tree_top_1_15,/area)
+"cn" = (/turf/forest/TreeTop1/tree_top_1_22,/area)
+"co" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_25,/area)
+"cp" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_32,/area)
+"cq" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_2,/area)
+"cr" = (/turf/forest/TreeTop1/tree_top_1_6,/area)
+"cs" = (/turf/forest/TreeTop1/tree_top_1_10,/area)
+"ct" = (/turf/forest/TreeTop1/tree_top_1_16,/area)
+"cu" = (/turf/forest/TreeTop1/tree_top_1_21,/area)
+"cv" = (/turf/forest/TreeTop1/tree_top_1_26,/area)
+"cw" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_31,/area)
+"cx" = (/turf/forest/ground/grass3,/area)
+"cy" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_1,/area)
+"cz" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_7,/area)
+"cA" = (/turf/forest/TreeTop1/tree_top_1_11,/area)
+"cB" = (/turf/forest/TreeTop1/tree_top_1_17,/area)
+"cC" = (/turf/forest/TreeTop1/tree_top_1_20,/area)
+"cD" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_27,/area)
+"cE" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_30,/area)
+"cF" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_14,/area)
+"cG" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_13,/area)
+"cH" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_12,/area)
+"cI" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_8,/area)
+"cJ" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_9,/turf/forest/TreeTop1/tree_top_1_9,/area)
+"cK" = (/turf/forest/TreeTop1/tree_top_1_18,/area)
+"cL" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_19,/area)
+"cM" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_28,/area)
+"cN" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_29,/area)
+"cO" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_9,/area)
+"cP" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_10,/area)
+"cQ" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_11,/area)
+"cR" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_7,/area)
+"cS" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/area)
+"cT" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_6,/area)
+"cU" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/area)
+"cV" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_4,/area)
+"cW" = (/turf/Turf3/Turf3/l179,/area)
+"cX" = (/turf/Turf3/Turf3/l23,/area)
+"cY" = (/turf/Turf3/Turf3/l54,/area)
+"cZ" = (/turf/Turf3/Turf3/l48,/area)
+"da" = (/turf/Turf3/Turf3/l24,/area)
+"db" = (/turf/Turf3/Turf3/l24,/turf/Turf3/Turf3/l73,/area)
+"dc" = (/turf/Turf3/Turf3/l54,/turf/Turf3/Turf3/l74,/area)
+"dd" = (/turf/Turf3/Turf3/l48,/turf/Turf3/Turf3/l75,/area)
+"de" = (/turf/Turf3/Turf3/l38,/area)
+"df" = (/turf/Turf3/Turf3/l178,/area)
+"dg" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_1,/area)
+"dh" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_2,/area)
+"di" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_3,/area)
+"dj" = (/turf/Turf3/Turf3/l26,/area)
+"dk" = (/turf/Turf3/Turf3/l55,/area)
+"dl" = (/turf/Turf3/Turf3/l49,/area)
+"dm" = (/turf/Turf3/Turf3/l27,/area)
+"dn" = (/turf/Turf3/Turf3/l76,/area)
+"do" = (/turf/Turf3/Turf3/l77,/area)
+"dp" = (/turf/Turf3/Turf3/l78,/area)
+"dq" = (/turf/Turf3/Turf3/l37,/area)
+"dr" = (/turf/Turf3/Turf3/l79,/area)
+"ds" = (/turf/Turf3/Turf3/l80,/area)
+"dt" = (/turf/Turf3/Turf3/l81,/area)
+"du" = (/turf/Turf3/Turf3/l27,/turf/Turf3/Turf3/l84,/turf/Turf3/Turf3/l83,/area)
+"dv" = (/turf/Turf3/Turf3/l27,/turf/Turf3/Turf3/l83,/area)
+"dw" = (/turf/Turf3/Turf3/l27,/turf/Turf3/Turf3/l82,/turf/Turf3/Turf3/l83,/area)
+"dx" = (/turf/Turf3/Turf3/l29,/turf/Turf3/Turf3/l93,/area)
+"dy" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l94,/area)
+"dz" = (/turf/Turf3/Turf3/l30,/area)
+"dA" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l104,/area)
+"dB" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l106,/area)
+"dC" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l108,/turf/Turf3/Turf3/l106,/area)
+"dD" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l108,/area)
+"dE" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l165,/area)
+"dF" = (/turf/Turf3/Turf3/l36,/area)
+"dG" = (/turf/forest/TreeTop1/tree_top_1_11,/turf/forest/TreeTop1/tree_top_1_28,/turf/forest/TreeTop1/tree_top_1_27,/turf/forest/TreeTop1/tree_top_1_30,/area)
+"dH" = (/turf/Turf3/Turf3/l87,/turf/Turf3/Turf3/l98,/area/cure)
+"dI" = (/turf/Turf3/Turf3/l88,/turf/Turf3/Turf3/l99,/area/cure)
+"dJ" = (/turf/Turf3/Turf3/l151,/area)
+"dK" = (/turf/Turf3/Turf3/l151,/turf/Turf3/Turf3/l161,/area)
+"dL" = (/turf/Turf3/Turf3/l151,/turf/Turf3/Turf3/l105,/area)
+"dM" = (/turf/Turf3/Turf3/l151,/turf/Turf3/Turf3/l107,/area)
+"dN" = (/turf/Turf3/Turf3/l143,/turf/Turf3/Turf3/l107,/area)
+"dO" = (/turf/Turf3/Turf3/l151,/turf/Turf3/Turf3/l109,/area)
+"dP" = (/turf/Turf3/Turf3/l151,/turf/Turf3/Turf3/l164,/area)
+"dQ" = (/turf/Turf3/Turf3/l152,/turf/Turf3/Turf3/l166,/area)
+"dR" = (/turf/forest/TreeTop1/tree_top_1_17,/turf/forest/TreeTop1/tree_top_1_8,/turf/forest/TreeTop1/tree_top_1_28,/area)
+"dS" = (/turf/Turf3/Turf3/l90,/area/cure)
+"dT" = (/turf/Turf3/Turf3/l92,/area/cure)
+"dU" = (/turf/Turf3/Turf3/l143,/area)
+"dV" = (/turf/Turf3/Turf3/l89,/area/cure)
+"dW" = (/turf/Turf3/Turf3/l91,/area/cure)
+"dX" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_9,/turf/forest/TreeTop1/tree_top_1_7,/area)
+"dY" = (/turf/Turf3/Turf3/l29,/area)
+"dZ" = (/turf/Turf3/Turf3/l171,/area)
+"ea" = (/turf/Turf3/Turf3/l170,/area)
+"eb" = (/turf/Turf3/Turf3/l143,/turf/Turf3/Turf3/l175,/area)
+"ec" = (/turf/Turf3/Turf3/l168,/area)
+"ed" = (/turf/Turf3/Turf3/l169,/area)
+"ee" = (/turf/Turf3/Turf3/l143,/turf/House/ExitHouse1,/area)
+"ef" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_19,/turf/forest/TreeTop1/tree_top_1_3,/area)
+"eg" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_7,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_7,/turf/forest/TreeTop1/tree_top_1_32,/area)
+"eh" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_7,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_7,/area)
+"ei" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_7,/turf/forest/TreeTop1/tree_top_1_2,/area)
+"ej" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_9,/turf/forest/tree1/tree_1_8,/turf/forest/TreeTop1/tree_top_1_30,/area)
+"ek" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_7,/area)
+"el" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_6,/turf/forest/tree1/tree_1_2,/turf/forest/tree1/tree_1_6,/turf/forest/TreeTop1/tree_top_1_31,/area)
+"em" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_6,/turf/forest/tree1/tree_1_2,/turf/forest/tree1/tree_1_6,/area)
+"en" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_6,/turf/forest/TreeTop1/tree_top_1_1,/area)
+"eo" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_5,/turf/forest/TreeTop1/tree_top_1_29,/area)
+"ep" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_6,/area)
+"eq" = (/turf/forest/TreeTop1/tree_top_1_22,/turf/invisible_wall,/area)
+"er" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_3,/turf/forest/TreeTop1/tree_top_1_30,/turf/invisible_wall,/area)
+"es" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_9,/turf/forest/tree1/tree_1_8,/area)
+"et" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_8,/area)
+"eu" = (/turf/forest/TreeTop1/tree_top_1_21,/turf/invisible_wall,/area)
+"ev" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_29,/area)
+"ew" = (/turf/forest/ground/grass3,/turf/forest/tree1/tree_1_1,/turf/invisible_wall,/area)
+"ex" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_5,/area)
+"ey" = (/turf/cave,/area)
+"ez" = (/turf/Portal/set1/Portal1,/turf/cave2,/area)
+"eA" = (/turf/Portal/set1/Portal2,/turf/cave2,/area)
+"eB" = (/turf/Portal/set1/Portal3,/turf/cave2,/area)
+"eC" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_1,/turf/invisible_wall,/area)
+"eD" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_2,/turf/forest/tree1/tree_1_1,/area)
+"eE" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_2,/turf/invisible_wall,/area)
+"eF" = (/turf/forest/ground/grass3,/turf/forest/tree1/tree_1_3,/area)
+"eG" = (/turf/Portal/set1/Portal4,/turf/cave2,/area)
+"eH" = (/turf/Portal/set1/Portal5,/turf/cave2,/area/Portal_350000_BC)
+"eI" = (/turf/Portal/set1/Portal6,/turf/cave2,/area)
+"eJ" = (/turf/Portal/set1/Portal7,/turf/cave2,/area)
+"eK" = (/turf/Portal/set1/Portal8,/turf/cave2,/area)
+"eL" = (/turf/Portal/set1/Portal9,/turf/cave2,/area)
+"eM" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_3,/turf/invisible_wall,/area)
+"eN" = (/turf/Turf3/Turf3/l133,/area)
+"eO" = (/turf/Turf3/Turf3/l137,/area)
+"eP" = (/turf/Turf3/Turf3/l140,/area)
+"eQ" = (/turf/Turf3/Turf3/l134,/area)
+"eR" = (/turf/Turf3/Turf3/l141,/area)
+"eS" = (/turf/Turf3/Turf3/l57,/area)
+"eT" = (/turf/Turf3/Turf3/l59,/area)
+"eU" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_4,/turf/invisible_wall,/area)
+"eV" = (/turf/Turf3/Turf3/l135,/area)
+"eW" = (/turf/Turf3/Turf3/l138,/area)
+"eX" = (/turf/Turf3/Turf3/l142,/area)
+"eY" = (/turf/Turf3/Turf3/l58,/turf/House/EnterHouse1,/area)
+"eZ" = (/turf/Turf3/Turf3/l60,/turf/House/EnterHouse1,/area)
+"fa" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_30,/turf/invisible_wall,/area)
+"fb" = (/turf/dark_grass,/area)
+"fc" = (/turf/forest/TreeTop1/tree_top_1_18,/turf/invisible_wall,/area)
+"fd" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_19,/turf/invisible_wall,/area)
+"fe" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_28,/turf/invisible_wall,/area)
+"ff" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_29,/turf/invisible_wall,/area)
+"fg" = (/turf/forest/ground/grass3,/turf/forest/tree1/tree_1_3,/turf/forest/tree1/tree_1_4,/turf/forest/tree1/tree_1_3,/area)
+"fh" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_3,/turf/invisible_wall,/area)
+"fi" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_2,/turf/invisible_wall,/area)
+"fj" = (/turf/forest/TreeTop1/tree_top_1_6,/turf/invisible_wall,/area)
+"fk" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_1,/area)
+"fl" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_9,/turf/forest/TreeTop1/tree_top_1_7,/turf/invisible_wall,/area)
+"fm" = (/turf/forest/TreeTop1/tree_top_1_11,/turf/invisible_wall,/area)
+"fn" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal1,/area)
+"fo" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal2,/area)
+"fp" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal3,/area)
+"fq" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_8,/area)
+"fr" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_9,/turf/forest/TreeTop1/tree_top_1_9,/turf/invisible_wall,/area)
+"fs" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal4,/area)
+"ft" = (/turf/Portal/set1/Portal5,/turf/ToCavePortal,/area)
+"fu" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal6,/area)
+"fv" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_3,/area)
+"fw" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_5,/turf/invisible_wall,/area)
+"fx" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_24,/turf/invisible_wall,/area)
+"fy" = (/turf/forest/ground/grass2,/turf/invisible_wall,/area)
+"fz" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal7,/area)
+"fA" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal8,/area)
+"fB" = (/turf/forest/ground/grass3,/turf/Portal/set1/Portal9,/area)
+"fC" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_32,/turf/invisible_wall,/area)
+"fD" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_6,/turf/invisible_wall,/area)
+"fE" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_1,/turf/invisible_wall,/area)
+"fF" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_7,/turf/invisible_wall,/area)
+"fG" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_31,/turf/invisible_wall,/area)
+"fH" = (/turf/cave,/turf/cave_entrance,/turf/ExitCave,/area)
+"fI" = (/turf/dark_grass,/turf/House/ExitHouse1ToWM,/area)
+"fJ" = (/turf/light_grass,/area)
+"fK" = (/turf/shore12,/area/Magus_Cave1)
+"fL" = (/turf/shore2,/area/Magus_Cave1)
+"fM" = (/turf/shore2,/turf/Magus_Summoning,/area/Magus_Cave1)
+"fN" = (/turf/shore11,/area/Magus_Cave1)
+"fO" = (/turf/shore4,/area/Magus_Cave1)
+"fP" = (/turf/light_grass,/area/Magus_Cave1)
+"fQ" = (/turf/shore3,/area/Magus_Cave1)
+"fR" = (/turf/shore5,/area/Magus_Cave1)
+"fS" = (/turf/shore2,/area/MagusSummoningLeave)
+"fT" = (/turf/Battle_1,/area/MagusSummoningLeave)
+"fU" = (/turf/shore3,/area/MagusSummoningLeave)
+"fV" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_23,/turf/invisible_wall,/area)
+"fW" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree2/tree_2_4,/area)
+"fX" = (/turf/forest/tree2/tree_2_3,/turf/forest/tree1/tree_1_7,/area)
+"fY" = (/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_6,/turf/forest/tree1/tree_1_8,/area)
+"fZ" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree2/tree_2_1,/turf/forest/tree1/tree_1_5,/area)
+"ga" = (/turf/forest/ground/grass2,/turf/forest/tree2/tree_2_2,/turf/forest/tree1/tree_1_6,/area)
+"gb" = (/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_6,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_5,/area)
+"gc" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_4,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_4,/area)
+"gd" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_3,/turf/forest/tree1/tree_1_1,/area)
+"ge" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_3,/turf/forest/tree1/tree_1_2,/turf/forest/tree1/tree_1_3,/turf/invisible_wall,/area)
+"gf" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_13,/turf/invisible_wall,/area)
+"gg" = (/turf/forest/TreeTop1/tree_top_1_10,/turf/invisible_wall,/area)
+"gh" = (/turf/forest/ground/grass2,/turf/forest/TreeTop1/tree_top_1_25,/turf/invisible_wall,/area)
+"gi" = (/turf/forest/TreeTop1/tree_top_1_12,/turf/invisible_wall,/area)
+"gj" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_2,/area)
+"gk" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_1,/turf/forest/TreeTop1/tree_top_1_3,/area)
+"gl" = (/turf/forest/TreeTop1/tree_top_1_11,/turf/forest/TreeTop1/tree_top_1_28,/turf/forest/TreeTop1/tree_top_1_27,/turf/forest/TreeTop1/tree_top_1_30,/turf/invisible_wall,/area)
+"gm" = (/turf/forest/ground/grass3,/turf/forest/TreeTop1/tree_top_1_1,/turf/forest/tree1/tree_1_9,/area)
+"gn" = (/turf/forest/ground/grass3,/turf/forest/tree1/tree_1_7,/area)
+"go" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_8,/turf/forest/tree1/tree_1_7,/turf/invisible_wall,/area)
+"gp" = (/turf/forest/ground/grass3,/turf/forest/tree1/tree_1_6,/area)
+"gq" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_5,/turf/forest/tree1/tree_1_6,/turf/invisible_wall,/area)
+"gr" = (/turf/forest/ground/grass2,/turf/forest/tree1/tree_1_1,/turf/forest/tree1/tree_1_2,/turf/forest/tree1/tree_1_1,/turf/invisible_wall,/area)
+"gs" = (/turf/Turf3/Turf3/l25,/area)
+"gt" = (/turf/Turf3/Turf3/l28,/area)
+"gu" = (/turf/Turf3/Turf3/l181,/area)
+"gv" = (/obj/Control,/turf/Turf3/Turf3/l30,/area)
+"gw" = (/turf/Turf3/Turf3/l144,/area)
+"gx" = (/turf/Turf3/Turf3/l152,/area)
+"gy" = (/turf/Turf3/Turf3/l150,/area)
+"gz" = (/turf/Turf3/Turf3/l157,/area)
+"gA" = (/turf/Turf3/Turf3/l154,/area)
+"gB" = (/turf/Turf3/Turf3/l154,/area/controlroom/C1)
+"gC" = (/turf/Turf3/Turf3/l159,/area/ExitControlroom)
+"gD" = (/turf/Turf3/Turf3/l31,/area)
+"gE" = (/turf/Turf3/Turf3/l58,/area/Controlroom)
+"gF" = (/turf/Turf3/Turf3/l60,/area/Controlroom)
+"gG" = (/turf/Turf3/Turf3/l151,/area/exitcontrolroom/EC1)
+"gH" = (/turf/Turf3/Turf3/l30,/turf/Turf3/Turf3/l93,/area)
+"gI" = (/turf/Turf3/Turf3/l87,/turf/Turf3/Turf3/l98,/area)
+"gJ" = (/turf/Turf3/Turf3/l88,/turf/Turf3/Turf3/l99,/area)
+"gK" = (/turf/Turf3/Turf3/l90,/area)
+"gL" = (/turf/Turf3/Turf3/l92,/area)
+"gM" = (/turf/Turf3/Turf3/l89,/area)
+"gN" = (/turf/Turf3/Turf3/l91,/area)
+"gO" = (/turf/Turf3/Turf3/l154,/area/airshipshipentrance/Air1)
+"gP" = (/turf/Turf3/Turf3/l159,/area/ExitShip)
+"gQ" = (/turf/Turf2/Turf2/l25,/area)
+"gR" = (/turf/Turf2/Turf2/l26,/area)
+"gS" = (/turf/Turf2/Turf2/l27,/area)
+"gT" = (/turf/Turf2/Turf2/l37,/area)
+"gU" = (/turf/Turf2/Turf2/l28,/turf/invisible_wall,/area)
+"gV" = (/turf/Turf2/Turf2/l29,/turf/invisible_wall,/area)
+"gW" = (/turf/Turf2/Turf2/l30,/turf/invisible_wall,/area)
+"gX" = (/turf/Turf2/Turf2/l31,/turf/invisible_wall,/area)
+"gY" = (/turf/Turf2/Turf2/l32,/area)
+"gZ" = (/turf/Turf2/Turf2/l33,/turf/invisible_wall,/area)
+"ha" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena1)
+"hb" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena3)
+"hc" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena5)
+"hd" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena7)
+"he" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena9)
+"hf" = (/turf/Turf2/Turf2/l34,/turf/invisible_wall,/area)
+"hg" = (/turf/Turf2/Turf2/l35,/turf/invisible_wall,/area)
+"hh" = (/turf/Turf2/Turf2/l36,/turf/invisible_wall,/area)
+"hi" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena2)
+"hj" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena4)
+"hk" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena6)
+"hl" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena8)
+"hm" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena10)
+"hn" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena11)
+"ho" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena13)
+"hp" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena15)
+"hq" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena17)
+"hr" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena19)
+"hs" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena12)
+"ht" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena14)
+"hu" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena16)
+"hv" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena18)
+"hw" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena20)
+"hx" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena21)
+"hy" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena22)
+"hz" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena23)
+"hA" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena24)
+"hB" = (/turf/Turf2/Turf2/l32,/area/Arena/Arena25)
+
+(1,1,1) = {"
+aaaaaaabaaaaaaaaaaabaaaaaaaaaaabaaaaaaaaaaabaaaaaaaaaaabaaaaaaaaaaabaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeafafafafafagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeafagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeafafagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajakakakakaiadadadadajakakakakakakaiadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaamacadadadadalaaaaaaaaaaaaacadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajanaaaaaaaaahakakakakanaaaaaaaaaaaaacadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaaoaaaaaaaaaaaaaaaaaaapaaaaaeagadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakaiadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakakakaiadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaqafafafafarasaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaqaraaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaahakakaiadadadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadadadadadadadadadadadadatauauavadadadadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakaiadadadad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakakakakakakakaiadadadadadadadadadadadawaxaxayauauavadadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakakakak
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakaiadadadadadadadadadawaxaxaxaxaxayavadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahauauauauauauauauauazaxaxaxaxaxaxaAadadadadadadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaBaCadadadadadadadadadadajakakakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaxaBaCadadadadadadadadadadajanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaBaCadadadadadadadadajakakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaeafafafafafafaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadajakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadadajakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadajanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaxaxaxaxaxaxaxaxaxaxaxaxaxaAadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaacadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakakakakakakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaahakakakanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeafafafaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeagadadadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahaiadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeafafaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaD
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeagadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahakakakaiadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeagadadadadaqaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadaqafaraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeagadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadaqafafaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+afafafafafafafafafafafafafafafafafafafafafafafafafagadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacadadadadadadadadalaaaaaaaaaaaaaaaaaaaaaaaaaa
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaqafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafagadadadadadadadadaqafafafafafafafafafafafafaf
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aHaIaJaHaGaGaGaKaLaMaNaOaPaQaRaGaGaGaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aHaSaTaHaGaGaGaHaGaGaGaGaGaHaHaGaGaGaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aHaUaVaHaGaGaGaHaWaXaYaZbabbaHaGaGaGaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+"}
+
+(1,1,2) = {"
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbdbebdbfbgbfbfbdbebdbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbfbgbfbfbhbibhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbdbebdbdbjbkbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcblbmbnbobcbcbcbcbcbcbcbcbcbcbcbcbcbfbgbfbhbibhbhbfbgbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbpbqbrbsbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbfbgbfbfbhbibhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbtbubvbwbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbdbebdbdbjbkbjbcbcbcbcbcblbmbnbobcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbxbybzbAbcbcbcbcbcbcbcbcbcbcbcbcbcbfbgbfbhbibhbhbfbgbfbcbcbcbcbcbpbqbrbsbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbBbcbCbDbcbcbcbcbcbcbcbcbcbcbcbcbcbdbebdbfbgbfbfbdbebdbcbcbcbcbcbtbubvbwbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbfbgbfbfbhbibhbcbcbcbcbcbxbybzbAbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbdbebdbdbjbkbjbcbcbcbcbcbBbcbCbDbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcblbmbnbobcbcbfbgbfbhbibhbhbfbgbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbpbqbrbsbcbcbdbebdbEbFbGbHbdbebdbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbtbubvbwbcbcbhbibhbIbJbKbLbhbibhbcbcbcbcbcbcbcbcbcbcbcbcbcbcblbmbnbobcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbxbybzbAbcbcbjbkbjbMbNbObPbjbkbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbpbqbrbsbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbBbcbCbDbcbcbfbgbfbQbRbSbTbfbgbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbtbubvbwbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbgbebdbdbebdbhbebdbdbcbcbcbcbcbcbcbcbcbcbcbcbcbcbxbybzbAbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbhbibhbhbibhbhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbBbcbCbDbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbgbjbkbjbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbfbgbfbjbgbfbfbgbfbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbdbebdbdbebdbdbebdbdbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbhbibhbhbhbhbibhbhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbjbkbjbjbjbjbkbjbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcblbmbnbobcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbfbfbgbfbfbfbfbgbfbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbpbqbrbsbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbjbjbkbjbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbtbubvbwbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbUbUbUbUbUbUbUbUbUbUbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbxbybzbAbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbUbUbUbUbUbUbUbUbUbUbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbBbcbCbDbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbUbUbUbUbUbUbUbUbUbUbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbjbkbjbjbkbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbfbgbhbfbgbfbgbhbfbgbcbcbcbcblbmbnbobcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbhbibhbibhbhbibcbcbcbcbpbqbrbsbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbjbkbjbjbkbcbcbcbcbtbubvbwbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbjbkbjbjbkbcbcbcbcbxbybzbAbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbfbgbhbfbgbfbgbhbfbgbcbcbcbcbBbcbCbDbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbhbibhbibhbhbibcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcblbmbnbobcbcbcbcbcbcbjbkbjbjbkbjbkbjbjbkbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbpbqbrbsbcbcbcbcbcbcbfbgbfbfbgbfbfbgbfbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbtbubvbwbcbcbcbcbcbcbhbibhbhbibhbhbibhbhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbxbybzbAbVbWbXbcbcbcbjbkbjbjbkbjbjbkbjbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbBbcbCbDbYbZcabcbcbcbfbgbfbfbgbfbfbgbfbfbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbdbebdbdbebdbdbebdbdbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbhbibhbhbibhbhbibhbhbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbjbkbjbjbkbjbjbkbjbjbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbccbcccbcbcccbcbcccbcbbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEcdcdcdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaFaF
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEcdcdcdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcdcecfcgchcicdaEaEaEaEaEcdcdcdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcjckclcmcncocpaEaEaEaEaEcdcdcdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcqcrcsctcucvcwaEaEaEaEaEcxcdcdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcyczcAcBcCcDcEaEaEaEaEaEcxcxcdcFcGcHcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcdcIcJcKcLcMcNaEaEaEaEaEcxcxcxcOcPcQcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcdcdcRcScdcdcdaEaEaEaEaEcxcxcxcRcScdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEcdcdcTcUcVcdcdaEaEaEaEaEcxcxcxcTcUcVcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWcXcYcZdadbdcdddacYcZdadbdcdddacYcZdedfaEaEaEaEaEaE
+aEaEcdcddgdhdicdcdaEaEaEaEaEcxcxcxdgdhdicdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdkdldmdndodpdmdkdldmdndodpdmdkdldqdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdkdldmdrdsdtdmdkdldmdrdsdtdmdkdldqdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdkdldmdudvdwdmdkdldmdudvdwdmdkdldqdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEcdcdcecfchcichcicdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdxdydzdzdzdzdzdzdzdzdzdzdAdBdCdDdEdFdfaEaEaEaEaEaE
+cdcecfcgchcicdaEaEaEaEaEcdceckdGcncocncochcicdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdHdIdJdKdJdJdJdJdJdJdJdJdLdMdNdOdPdQdfaEaEaEaEaEaE
+cjckclcmcncocpaEaEaEaEaEcjckcldRcncocncocncocpaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdSdTdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+cqcrcsctcucvcwaEaEaEaEaEcqcrcsctcucvcucvcucvcwaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdVdWdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+cyczcAcBcCcDcEaEaEaEaEaEcydXcAcBcCcCcCcCcCcDcEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+cdcIcJcKcLcMcNaEaEaEaEaEcdcIcJcKcLcLcLcLcLcMcNaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWcXcYcZdacYcZdedUdUcXdacYcZdadacYcZdedfaEaEaEaEaEaE
+cdcdcRcScdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdkdldmdkdldqdUdUdjdmdkdldmdmdkdldqdfaEaEaEaEaEaE
+cdcdcTcUcVcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdkdldmdkdldqdUdUdjdmdkdldmdmdkdldqdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdYdZeadzdzdzdFdUdUdYdzdzdzdzdzdzdzdFdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWebeceddUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdfaEaEaEaEaEaE
+cfchchcichcicdcecfchcichcicfchchcichcicdcecfchcichaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWcXdadadadadadadadadadadedUdUcXdadadedfaEaEaEaEaEaE
+dGcncncocncochckdGcncocncodGcncncocncochckdGcncocnaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdmdmdmdmdmdmdmdmdmdmdqdUdUdjdmdmdqdfaEaEaEaEaEaE
+dRcncncocncocncldRcncocncodRcncncocncocncldRcncocnaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdjdmdmdmdmdmdmdmdmdmdmdqdUdUdjdmdmdqdfaEaEaEaEaEaE
+ctcucucvcucvcucsctcucvcucvctcucucvcucvcucsctcucvcuaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcWdYdzdzdzdzdzdzdzdzdzdzdFeeeedYdzdzdFdfaEaEaEaEaEaE
+dGcncncocncochckdGcncocncodGcncncocncochckdGcncocnaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dRcncncocncocncldRcncocncodRcncncocncocncldRcncocnaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+ctcucucvcucvcucsctcucvcudGcncncocncochckdGctcucvcuaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+cBcCcCcocncocncocncocncCdRcncncocncocncldRcncocncCaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dGcncncocncochckdGcvcuefctcucucvcucvcucsctcucvcucLaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dRcncncocncocncldRegeheicBcCcCcocncocncocnejehekcSaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+ctcucucvcucvcucsctelemencKcLcLcvcucvcucvcueoemepcUaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+cBcCcCcocncocncoeqerdgemehekesehekeseheketdhdidgdhaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFaFaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+cKcLcLcvcucvcucveuevcxewemepexemepexemepcUcdcdcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFeyezeAeBeyaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+ehekesehekesehekcScxcxcxeCeDdhdidgdhdgeDeEeFcxcxcxaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFeyeyeGeHeIeyeyaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+emepexemepexemepcUcxcxcxcxcdcdcdcdcdcdcdcxcxcxcxcxaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFeyeyeyeJeKeLeyeyeyaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dgeDdhdidgdhdgeDeEeMcxcxcxcxcdcdcdcdcdcxcxcxcxcxcxaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeNeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOePaEaEaEaEaEaEaE
+cdcdcdcdcdcdcdcdcdcdcxcxcxcxcdcdcdcdcxcxcxcxcxcxcxaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeQeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeRaEaEaEaEaEaEaE
+cdcdcdcdcdcdcdcdcxcxcxcxcxcxcxcdcxcxcxcxcxcxcxcxcxaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeQeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeRaEaEaEaEaEaEaE
+cdcdcdcdcdcdcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxcdcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeQeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeRaEaEaEaEaEaEaE
+cgchcicdcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxcdcdcdcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeQeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeOeRaEaEaEaEaEaEaE
+cmcncocpcdcdcxcxcxcxcxcdcdcdcxcxcxcxcxcdcdcdcdcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeQeOeOeOeOeOeOeOeOeOeOePeSeTeNeOeOeRaEaEaEaEaEaEaE
+ctcucvcwcdcxcxcxcxcxcdcdcdcdcdcdcdcdcdeUcfcgchcicdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEeVeWeWeWeWeWeWeWeWeWeWeXeYeZeVeWeWeXaEaEaEaEaEaEaE
+cBcCcDfacdcxcxcxcdcdcdcdcdcdcdcdcdcdcjckclcmcncocpaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+fcfdfeffcxcxcxcxcdcdcdcdcdcdcdcdcdcdcqcrcsctcucvcwaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cScdcxcxcxcxcxcxcdcdcdcdcdcecfchcicdcyczcAcBcCcDcEaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cUcxcxcxcxcxcxcxcxcdcdcdceckdGcncochcicIcJcKcLcMcNaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+dhfgcxcdcdcxcxcxcxcxcdfhckcldRcncocncocpcRcScdcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyeyeyeyeyaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cxcxcxcdcdcxcxcxcxcxcxfifjcsctcucvcucvcwcTcUcVcdcdaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFeyeyeyeyeyeyeyeyeyaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cdcxcxcxcdcdcxcxcxcxcxfkflfmcBcCcCcCcDcEdgdhdicdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFeyeyeyeyeyeyeyaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cdfnfofpcxcdcdcdcdcxcxcxfqfrcKcLcLcLcMcNcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyeyeyeyeyaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cdfsftfufvfwcgchfxfycxcxcxcRcScRekcScdcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFaFaFeyeyeyaFaFaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cdfzfAfBfifjcmcncofCcxcxcxfDcUcTepcUcVcdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyeyeyaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbaEaEaEaEaEaEaE
+cdcdcdcdfEfFctcucvfGcxcxcxeCdhdidgdhdicdcdcdcdcdcdaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaFeyfHeyaFaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEfIfIfIfIfIfIfIfIfIfIfIfIfIfIfIfIfIfIaEaEaEaEaEaEaE
+"}
+
+(1,1,3) = {"
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadajakakakakakakakakakakakaiadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadajanfJfJfJfJfJfJfJfJfJfJfJahaiadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadajanfJfJfJfJfJfJfJfJfJfJfJfJfJahaiadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadajanfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJahaiadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJahaiadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadaqarfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadaqarfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadaqarfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadaqarfJfJfJfJfJfJfJfJfJfJfJfJfJaeagadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadaqafafafafafafafafafafafafafagadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadfKfLfLfLfMfLfLfLfNadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadfOfPfPfPfPfPfPfPfQadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadfOfPfPfPfPfPfPfPfQadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadfOfPfPfPfPfPfPfPfRakakakakakakaiadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+adadadadadadadadadadadadadadadadadadadalfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fSakakakakakakakakakakakakakakakakakakanfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJahakakakaiadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJaeafafafagadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJaeafafafagadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJaeafafafagadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJfJacadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfTfUadadadadadadadadadadadadadadadadadadadadadadadaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+"}
+
+(1,1,4) = {"
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdfVfxcxeUcfchcichcicfchchcichcicdcecfchcfchcichcicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncofVckdGcncocncodGcncncocncochckdGcndGcncocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncocncldRcncocncodRcncncocncocncldRcndRcncocncocncdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcucvcucsctcucvcucvctcucucvcucvcucsctcuctcucochcvcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncochckdGcncocncodGcncncocncochckdGcncncncocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncocncldRcncocncodRcncncocncocncldRcncncncvcncvcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcucvcucsctcucvcudGcncncocncochckdGctcucncococncocpcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncocncocncocncCdRcncncocncocncldRcncocncocochckcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncochckdGcvcuefcucvcucvcucvcucsctcucvcucvcocnclcNcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncocncldRegeheicncocncocncocncocnejehekfWfXfYcScdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcucvcucsctelemencKcLcLcvcucvcucvcueoemepfZgagbgccdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncocncoeqerdgemehekesehekeseheketdhdidgdhgdeEgeeMcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdchcfchcichcicdewemepexemepexemepcUcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcndGcncocncocEcdeCeDdhdidgdhdgeDeEdicdcdcdcdeUgffVchcichcicdcecfcichcicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcndRcncocncocncdcdcdcdcdcdcdcdcdcdcdcdcdcdeUckdGcncncocncochckdGcocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcuctcucochcvcwcdcdcdcdcdcdcdcdcdcdcdcdcdfhckclcncncocncochckdGctcocncocncdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncncncocncocEcdcdcdcdcdcxcxcxcxcxcxcxcdfjfjggcncncocncocncldRcncochcvcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncncncvcncvcEcdcdcdcdcxcxcxcxcxcxcxcxcxghfwgicncncncocncochcncocncochcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcucncococncocpcdcdcdcdcxcxcxcxcxcxcxcxcxgjfjggcncncocncochckcocncochckcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcddRcncocncockcwcdcdcxcxcxcxcxcxcxcxcxcxcxgkgheqcocncocncocnclcocncocnclcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdctcucochcvclcNcdcxcxcxcxcxcxcxcxcxcxcxcxgjfwglcocucvcucvcucscvcucvcucscdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcncncocncocScdcdcxcxcxcxcxcxcxcxcxcxcxfvckgieqcncocncochckdGctcocncocncdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cfchchcichcicdcecfchcichcicfchchcichcicdcecfchcfcncncvcncvgccdcdcxcxcxcxcxcxcxcxcxcxcxgjfjggeqcncocncocncldRcncochcvcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dGcncncocncochckdGcncocncodGcncncocncochckdGcndGcncocncocEgeeMcdcxcxcxcxcxcxcxcxcxcxcxfkgheqghcucvcucvcucsctcucocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dRcncncocncocncldRcncocncodRcncncocncocncldRcndRcncocncocncdcdcxcxcxcxcxcxcxcxcxcxcxcxcxfkgheqcococncocncocnejcvcncvcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+ctcucucvcucvcucsctcucvcucvctcucucvcucvcucsctcuctcucochcvcwcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxgmfdcLcvcucvcucvcueocdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dGcncncocncochckdGcncocncodGcncncocncochckdGcncncncocncocEcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxgngoesehekeseheketdhcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dRcncncocncocncldRcncocncodRcncncocncocncldRcncncncvcncvcEcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxgpgqexemepexemepcUcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+ctcucucvcucvcucsctcucvcudGcncncocncochckdGctcucncococncocpcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxewgrdhdidgdhdgeDeEdicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cBcCcCcocncocncocncocncCdRcncncocncocncldRcncocncocochckcwcdcdcxcxcxcxcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dGcncncocncochckdGcvcuefcucvcucvcucvcucsctcucvcucvcocnclcNcdcdcxcxcxcxcdcdcdcdcdcdcdcdcdcdeUcfcgchcicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dRcncncocncocncldRegeheicncocncocncocncocnejehekfWfXfYcScdcdcxcxcxcxcxcdcdcdcdcdcdcdcdcdcjckclcmcncocdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+ctcucucvcucvcucsctelemencKcLcLcvcucvcucvcueoemepfZgagbgccdcdcxcxcxcxcxcdcdcdcdcdcdcdcdcdcqcrcsctcucncdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cBcCcCcocncocncoeqerdgemehekesehekeseheketdhdidgdhgdeEgeeMcxcxcxcxcxcdcdcdcdcdcdcdcdcdcdcyczcAcBcCcucdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cKcLcLcvcucvcucveuevcxewemepexemepexemepcUcdcdcdcdcdcdcxcxcxcxcxeUgffVchcichcicdcecfcichcicIcJcKcLcMcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+ehekesehekesehekcScxcxcxeCeDdhdidgdhdgeDeEeFcxcxcxcxcxcxcxcxcxeUckdGcncncocncochckdGcocncocpcRcScdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+emepexemepexemepcUcxcxcxcxcdcdcdcdcdcdcdcxcxcxcxcxcxcxcxcxcxfhckclcncncocncochckdGctcocncvcwcTcUcVcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dgeDdhdidgdhdgeDeEeMcxcxcxcxcdcdcdcdcdcxcxcxcxcxcxcxcxcxcxcxfifjcscncncocncocncldRcncochcDcEdgdhdicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcxcxcxcxcdcdcdcdcxcxcxcxcxcxcxcxcxcxcxcxfkghcncocucvcucvcucsctcucocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcxcxcxcxcxcxcxcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxcxfkghcncococncocncocnejcvcncvcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxcdcdcdcdcxcxcxcxcxcxgmcLcLcvcucvcucvcueocdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cgchcicdcdcdcxcxcxcxcxcxcxcxcxcxcxcxcxcxcdcdcdcdcdcdcdcxcxcxcxcxgnekesehekeseheketdhcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cmcncocpcdcdcxcxcxcxcxcdcdcdcxcxcxcxcxcdcdcdcdcdcdcdcdcxcxcxcxcxgpepexemepexemepcUcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+ctcucvcwcdcxcxcxcxcxcdcdcdcdcdcdcdcdcdeUcfcgchcicdcdcdcdcdcxcxcxeweDdhdidgdhdgeDeEdicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cBcCcDfacdcxcxcxcdcdcdcdcdcdcdcdcdcdcjckclcmcncococncochfxfVfxcxeUcfchcichcicfchchcichcicdcecfchcfchcichcicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+fcfdfeffcxcxcxcxcdcdcdcdcdcdcdcdcdcdcqcrcsctcucncocucvcncocncofVckdGcncocncodGcncncocncochckdGcndGcncocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cScdcxcxcxcxcxcxcdcdcdcdcdcecfchcicdcyczcAcBcCcucvcncocncocncocncldRcncocncodRcncncocncocncldRcndRcncocncocncdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cUcxcxcxcxcxcxcxcxcdcdcdceckdGcncochcicIcJcKcLcMcocncocucvcucvcucsctcucvcucvctcucucvcucvcucsctcuctcucochcvcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+dhfgcxcdcdcxcxcxcxcxcdfhckcldRcncocncocpcRcScdcdcvcucvcncocncochckdGcncocncodGcncncocncochckdGcncncncocncocEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cxcxcxcdcdcxcxcxcxcxcxfifjcsctcucvcucvcwcTcUcVcdcocncocncocncocncldRcncocncodRcncncocncocncldRcncncncvcncvcEcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcxcxcxcdcdcxcxcxcxcxfkflfmcBcCcCcCcDcEdgdhdicdcocncocucvcucvcucsctcucvcudGcncncocncochckdGctcucncococncocpcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdfnfofpcxcdcdcdcdcxcxcxfqfrcKcLcLcLcMcNcdcdcdcdcocncocCcocncocncocncocncCdRcncncocncocncldRcncocncocochckcwcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdfsftfufvfwcgchfxfycxcxcxcRcScRekcScdcdcdcdcdcdcvcucvcncocncochckdGcvcuefctcucucvcucvcucsctcucvcucvcocnclcNcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdfzfAfBfifjcmcncofCcxcxcxfDcUcTepcUcVcdcdcdcdcdcocncocncocncocncldRegeheicBcCcCcocncocncocnejehekfWfXfYcScdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdfEfFctcucvfGcxcxcxeCdhdidgdhdicdcdcdcdcdcocncocucvcucvcucsctelemencKcLcLcvcucvcucvcueoemepfZgagbgccdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcvcucvcCcocncocncoeqerdgemehekesehekeseheketdhdidgdhgdeEgeeMcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcocncocLcvcucvcucveucNcdewemepexemepexemepcUcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdehekesehekesehekcScdcdcdeCeDdhdidgdhdgeDeEdicdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdemepexemepexemepcUcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcddgeDdhdidgdhdgeDeEeMcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+"}
+
+(1,1,5) = {"
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+cXdadadadadadadadadadadadadagsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmgugugugugugugudmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmgugugugugugugudmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdzdzdzdzgvdzdzdzdzdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgwdJdJdJdJdJdJdJgxdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgygAgAgAgBgAgAgAgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dYdzdzdzdzdzgCgCgCdzdzdzdzdzgDaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcXdadagsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdjeSeTgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdYgEgFgDaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcXgsgwdJgGgxcXgsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdjgtgydUdUgzdjgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdYgDgydUdUgzdYgDaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcXgsgwdUdUdUdUdUdUgxcXgsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdYgDgydUdUdUdUdUdUgzdYgDaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEcXgsgwdUdUdUdUdUdUdUdUdUdUgxcXgsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEdjgtgydUdUdUdUdUdUdUdUdUdUgzdjgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+cXdadadadadadadadadadadadadadadadadadadadagsdjgtgydUdUdUdUdUdUdUdUdUdUgzdjgtcXdadadadadadadadadadadadadadadadadadadadagsaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtdYgDgydUdUdUdUdUdUdUdUdUdUgzdYgDdjdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmgHdydzdAdBdDdzdzdmdmdmdmdmdmdmdmdmdmgtgwdUdUdUdUdUdUdUdUdUdUdUdUdUdUgxdjdmdmdmdmdmdmdmdmdmdmdzdzdAdBdDdzgHdydmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgIgJdJdLdMdOdJgxdjdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmgtgwdJdLdMdOdJgIgJdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgKgLdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUgKgLdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgMgNdUdUdUdUdUgzdYdzdzdzdzdzdzdzdzdzgDgAdUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdYdzdzdzdzdzdzdzdzdzgDgydUdUdUdUdUgMgNdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUdJdJdJdJdJdJdJdJdJdJdJdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdJdJdJdJdJdJdJdJdJdJdJdUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUgzcXdadadadadadadadadagsgydUdUdUdUdUdUdUdUdUdUdUdUdUdUgzcXdadadadadadadadadagsgydUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgydUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmgtgygAgAgAgAgAgAgzdjdmdmdmdmdmdmdmdmgtgDgAdUdUdUdUdUdUdUdUdUdUdUdUdUdUgzdYdmdmdmdmdmdmdmdmdmgtgygAgAgAgAgAgAgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdzdzdzdzdzdzdzdzdmdmdmdmdmdmdmdmgtgDgwdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUdUgxdYdmdmdmdmdmdmdmdmdmdzdzdzdzdzdzdzdzdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtgDgwdUdUdUgAgAdUdUdUdUdUdUdUdUgAgAdUdUdUgxdYdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtgDgwdUdUdUgzcXgsgydUdUdUdUdUdUgzcXgsgydUdUdUgxdYdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtgDgwdUdUdUgzcXdmgtgydUdUdUdUdUdUgzdjdmgsgydUdUdUgxdYdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtgDgwdUdUdUgzcXdmdmgtgydUdUdUdUdUdUgzdjdmdmgsgydUdUdUgxdYdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmgtgDdUdUdUdUgzcXdmdmdmgtgydUdUdUdUdUdUgzdjdmdmdmgsgydUdUdUgxdYdjdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmgtgydUdUdUgzcXdmdmdmdmgtgydUdUdUdUdUdUgzdjdmdmdmdmgsgydUdUdUgxdjdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmgtgydUdUgzcXdmdmdmdmdmgtgygAgAgOgOgAgAgzdjdmdmdmdmdmgsgydUdUgzdjdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgHdygDgydUgzdYdzdzdjdmgtdzgDgPgPgPgPgPgPgPgPdYdzdjdmgtdzdzgDdUdUgzdYgHdydjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgIgJdJdUdUdUdJdJgxdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgwdJdJdUdUdUdJgIgJdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgKgLdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUgKgLdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgMgNdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUgMgNdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgydUdUdUdUdUdUdUgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgydUdUdUdUdUdUdUgzdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmgtgygAgAgAgAgAgAgAgzdjdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtgygAgAgAgAgAgAgAgzdjdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdadadadadadadadadadmdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmgtdadadadadadadadadadmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+djdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEdjdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmgtaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+dYdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzgDaEaEaEaEaEaEaEaEaEaEaEaEdYdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzdzgDaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+"}
+
+(1,1,6) = {"
+gQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSaEaE
+gSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRaEaE
+gQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSaEaE
+gQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSaEaE
+gQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRaEaE
+gSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRaEaE
+gSgQgRgRgXgYgYgYgYhagYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhbgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhcgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhdgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhegYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSaEaE
+gQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSaEaE
+gSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRaEaE
+gQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSaEaE
+gQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSaEaE
+gQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSaEaE
+gSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRaEaE
+gQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSaEaE
+gQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSaEaE
+gQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRaEaE
+gSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRaEaE
+gSgQgRgRgXgYgYgYgYhigYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhjgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhkgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhlgYgYgYgYgZgQgRgSgSgSgSgQgRgRgXgYgYgYgYhmgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSaEaE
+gQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSaEaE
+gSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRaEaE
+gQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSaEaE
+gQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSaEaE
+gSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgQgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSaEaE
+gRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgTgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYhngYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhogYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhpgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhqgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYhrgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgRgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSaEaE
+gSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgQgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSaEaE
+gSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgQgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSaEaE
+gRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgTgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYhsgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhtgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhugYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhvgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYhwgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgRgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSaEaE
+gSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgQgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSaEaE
+gSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgRgSgQgSgQgSgSgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRgQgRgSgQgRgRgSgQgRgSgQgRgSgRgSgRgRgTgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgSgQgSgQgSgSgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgQgQgQgSgSgQgRgSgSaEaE
+gRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRgQgRgQgRgSgSgUgVgVgVgVgVgVgVgVgVgWgSgQgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgTgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRgTgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgTgRgRaEaE
+gSgSgQgRgRgXgYgYgYgYhxgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhygYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhzgYgYgYgYgZgQgRgSgSgSgQgRgRgXgYgYgYgYhAgYgYgYgYgZgQgRgSgSgRgSgSgQgRgRgXgYgYgYgYhBgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRgQgRgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgSgQgRgRaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSgRgSgQgRgSgSgXgYgYgYgYgYgYgYgYgYgZgQgRgSgSaEaE
+gSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSgRgSgQgRgSgShfhghghghghghghghghghhgQgRgSgSaEaE
+gSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgTgQgRgSgQgRgQgRgSgQgSgQgQgRgSgSaEaE
+gRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRgQgRgSgQgRgRgSgQgRgSgQgSgQgRgSgRgRgSgQgRgRaEaE
+gSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSgRgSgQgRgSgSgQgRgSgQgTgQgRgSgQgSgQgQgRgSgSaEaE
+gSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSgRgSgQgRgSgSgQgRgQgQgRgQgRgSgQgQgRgQgRgSgSaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+"}
+
+(1,1,7) = {"
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+aEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+fJfJfJfJfJfJfJaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaEaE
+"}

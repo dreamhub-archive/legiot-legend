@@ -1,0 +1,35 @@
+// DM Environment file for Legiot Legend.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: Dog.dmi
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "backup"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Airship.dm"
+#include "Area Changes.dm"
+#include "Battle.dm"
+#include "Legiot Legend.dm"
+#include "Login.dm"
+#include "save.dm"
+#include "Skills.dm"
+#include "stats and vars.dm"
+#include "turf.dm"
+#include "Verbs.dm"
+#include "World.dmp"
+// END_INCLUDE
+
