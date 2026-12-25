@@ -17,7 +17,7 @@ Its distinguishing feature is not the battles but the **in-game map editor** —
 | **Contents** | 12 source files · 2 maps · 36 icon sheets · 10 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/legiot-legend
+https://atomixentertainment.org/legiot-legend
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
